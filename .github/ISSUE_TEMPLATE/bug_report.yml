@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Thanks for taking the time to report a problem.
-        Please do **not** paste your licence key or licence files — the Licence ID from the About page is enough.
+        Please do **not** paste your licence key or licence files — the Licence ID from the License page is enough.
   - type: textarea
     id: what-happened
     attributes:
@@ -53,7 +53,7 @@ body:
     id: licence-id
     attributes:
       label: Licence ID (optional — PRO)
-      description: "About page → Licence ID (PRO only). Issues that quote a valid Licence ID are handled first. Never paste the licence key or licence files."
+      description: "License page → Licence ID (PRO only, click to copy). Issues that quote a valid Licence ID are handled first. Never paste the licence key or licence files."
       placeholder: CPC-PRO-...
   - type: input
     id: windows

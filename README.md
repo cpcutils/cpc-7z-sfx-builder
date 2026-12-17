@@ -101,7 +101,7 @@ Full guide (13 chapters): [cpcutils.com/docs/en/01-what-is-it](https://cpcutils.
 
 Open an issue on the [issue tracker](https://github.com/cpcutils/cpc-7z-sfx-builder/issues). The templates ask for the version, the edition (Free or PRO), your Windows version and the steps to reproduce.
 
-**Licence ID (PRO):** the About page shows the Licence ID of the activated licence. Copy it into the Licence ID field. **Issues that quote a valid Licence ID are handled first.** The ID is a reference, not the key — never post your licence key or licence files.
+**Licence ID (PRO):** the License page shows the Licence ID of the activated licence; click it to copy it to the clipboard. Paste it into the Licence ID field. **Issues that quote a valid Licence ID are handled first.** The ID is a reference, not the key — never post your licence key or licence files.
 
 ## Support
 

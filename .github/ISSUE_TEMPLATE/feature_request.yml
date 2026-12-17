@@ -35,5 +35,5 @@ body:
     id: licence-id
     attributes:
       label: Licence ID (optional — PRO)
-      description: "About page → Licence ID (PRO only). Issues that quote a valid Licence ID are handled first."
+      description: "License page → Licence ID (PRO only, click to copy). Issues that quote a valid Licence ID are handled first."
       placeholder: CPC-PRO-...
