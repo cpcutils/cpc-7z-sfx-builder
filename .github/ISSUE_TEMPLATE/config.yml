@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://cpcutils.com/docs/en/01-what-is-it
+    about: The full user guide, chapter by chapter (13 chapters).
+  - name: Changelog
+    url: https://cpcutils.com/changelog
+    about: Every published build and what changed.
+  - name: Product page
+    url: https://cpcutils.com/sfx-builder
+    about: Downloads, editions and pricing.
+  - name: Contact
+    url: https://cpcutils.com/contact
+    about: Questions about licences, orders or support.

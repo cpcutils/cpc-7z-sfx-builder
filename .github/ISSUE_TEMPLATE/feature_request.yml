@@ -1,0 +1,39 @@
+name: Feature request
+description: Suggest an idea or an improvement
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. Please describe what you would like the program to do — not how the code should do it.
+        Do **not** paste your licence key or licence files.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: What are you trying to do?
+      description: The job or the situation where this feature would help.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: 1.0.8.38
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options:
+        - Free
+        - PRO
+  - type: input
+    id: licence-id
+    attributes:
+      label: Licence ID (optional — PRO)
+      description: "About page → Licence ID (PRO only). Issues that quote a valid Licence ID are handled first."
+      placeholder: CPC-PRO-...
