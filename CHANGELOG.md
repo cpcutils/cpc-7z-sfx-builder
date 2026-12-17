@@ -2,6 +2,12 @@
 
 All notable changes to CPC 7z SFX Builder. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
 
+## [1.0.8.39] — 2026-12-17
+
+- **License ID: click to copy on the License page.**
+- On the License page the License ID can be copied to the clipboard with a click; a Copy label appears next to the ID and the copied confirmation replaces it.
+- The built-in help (English and Hungarian) explains how the License ID is used on GitHub issues — quote the ID, never the licence key.
+
 ## [1.0.8.38] — 2026-11-28
 
 - DPI scaling sweep: the application manifest enables DPI awareness by default (sharp at 125% and 150%), and edit boxes, icons, drop-downs, checkboxes, the tab strip and navigation labels scale with the window.
