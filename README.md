@@ -24,9 +24,15 @@ Typical jobs: WinPE and recovery tool packages (diagnostic tools, scripts, VMD/R
 
 **Password and package appearance.** A password is asked for before extraction (AES-256). The running package can show a progress bar or run silent; the splash screen can be turned off with a PRO licence.
 
-**Run after extraction.** Choose the program to start, its parameters, a finish message, the extraction folder (Temp, a user folder, ProgramData or beside the package), preparation steps that run after extraction and before the main program in the order you list them, and a separate switch to delete the temporary files afterwards.
+**Run after extraction.** Choose the program to start, its parameters, a finish message, the extraction folder (Temp, a user folder, ProgramData or beside the package), pre-install files (`.cmd`, `.exe`, `.reg` files that run after extraction and before the main program in the order you list them), and a separate switch to delete the temporary files afterwards.
 
 **Installer mode.** One switch turns the same project into a Windows installer: a 3-step wizard, target folder, architecture, desktop and Start-menu shortcuts, uninstall entry, AppId and "run after installation". Turn the switch off and the package is portable again.
+
+**Code signing.** The finished package can be signed with a code-signing certificate from the Windows certificate store, including a timestamp — the target machine then sees your publisher name instead of an unknown publisher.
+
+**Integrity protection.** The configuration is signed with Ed25519 and the payload is sealed with a SHA-256 hash. Any change to the package after the build fails validation at run time and blocks extraction (PRO can turn this off, Free always has it on).
+
+**Build-page options (PRO).** *Hide package* keeps the payload and configuration hidden from archive tools; *Watermark (build id)* embeds an identifier in the package so a leaked build can be traced back.
 
 **Check page.** Static analysis without running the code: build, date, size, SHA-256 and type, followed by the Config, Payload, Stub and Integrity rows and the final Result. It says *Passed* only when every line is green. A non-CPC file is still identified by format and its embedded archive is inspected.
 
