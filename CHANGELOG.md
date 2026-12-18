@@ -2,6 +2,10 @@
 
 All notable changes to CPC 7z SFX Builder. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
 
+## [1.0.8.43] — 2026-12-18
+
+- About page redesigned to match the launcher (48 px icon, licence card with click-to-copy Licence ID); language menu now shows language names instead of codes; help footer updated to CPC Utils.
+
 ## [1.0.8.40] — 2026-12-18
 
 - Help: packaged help uses the new CPC Utils footer.
