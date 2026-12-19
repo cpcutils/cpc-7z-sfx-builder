@@ -2,6 +2,10 @@
 
 All notable changes to CPC 7z SFX Builder. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
 
+## [1.0.8.47] — 2026-12-19
+
+- Névjegy: kettőspontok a címkék végén és közös értékoszlop-igazítás (Weboldal:, Hibabejelentés:, Licenc és kapcsolat:).
+
 ## [1.0.8.46] — 2026-12-19
 
 - Névjegy: GitHub oldal és GitHub Issues link, valamint halványabb „Licenc és kapcsolat” (support@cpcutils.com) sor; a hibabejelentés elsődlegesen GitHubra mutat.
