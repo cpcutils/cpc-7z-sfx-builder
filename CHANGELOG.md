@@ -2,6 +2,10 @@
 
 All notable changes to CPC 7z SFX Builder. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
 
+## [1.0.8.51] — 2026-12-20
+
+- About page: "Check for updates" is now a clickable link (accent purple, semi-bold, hover underline and hand cursor) with extra spacing before the Website row; the repeated version number next to it was removed.
+
 ## [1.0.8.50] — 2026-12-20
 
 - Default UI language English on first run; license key dialog DPI and button sizing fixed.
