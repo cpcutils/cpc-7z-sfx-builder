@@ -2,6 +2,10 @@
 
 All notable changes to CPC 7z SFX Builder. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
 
+## [1.0.8.50] — 2026-12-20
+
+- Default UI language English on first run; license key dialog DPI and button sizing fixed.
+
 ## [1.0.8.48] — 2026-12-19
 
 - UI texts: licence tab help lines and the empty Unpacker hint updated.
