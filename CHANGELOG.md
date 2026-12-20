@@ -2,6 +2,10 @@
 
 All notable changes to CPC 7z SFX Builder. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
 
+## [1.0.8.52] — 2026-12-20
+
+- Update package: the extractor exe now carries the CPC 7z SFX Builder icon.
+
 ## [1.0.8.51] — 2026-12-20
 
 - About page: "Check for updates" is now a clickable link (accent purple, semi-bold, hover underline and hand cursor) with extra spacing before the Website row; the repeated version number next to it was removed.
