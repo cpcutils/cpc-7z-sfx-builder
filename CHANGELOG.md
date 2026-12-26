@@ -2,6 +2,10 @@
 
 All notable changes to CPC 7z SFX Builder. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
 
+## [1.0.8.55] — 2026-12-26
+
+- stub: marker kozul a kesobbi (Uninstall.exe fix) + authPublisher CPC Utils
+
 ## [1.0.8.54] — 2026-12-22
 
 - Update window: the license update period is now shown, and if the latest version was released after that date, the window warns that after installing the update the program starts in FREE mode (renew on the License tab).
