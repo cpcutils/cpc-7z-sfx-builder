@@ -2,6 +2,18 @@
 
 All notable changes to CPC 7z SFX Builder. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
 
+## [1.0.8.58] — 2026-12-27
+
+- Review fixes (F24-F32):
+- FIX: signing certificate selection was off by one (wrong certificate used, last entry gave 'automatic').
+- FIX: language list in Settings could pair names with the wrong language codes.
+- FIX: profile JSON could be invalid (trailing comma with missing files; unescaped control characters).
+- FIX: signing now safe when the output path contains an apostrophe (environment variables instead of command text).
+- FIX: drag-and-drop copy now detects write errors instead of counting them as success.
+- FIX: junctions/symbolic links are no longer followed when deleting or adding folders.
+- FIX: 7-Zip arguments quote paths and file names correctly (spaces, apostrophes, trailing backslashes).
+- FIX: licence diagnostic message no longer overwritten; retired legacy LIC1 branch removed.
+
 ## [1.0.8.55] — 2026-12-26
 
 - stub: marker kozul a kesobbi (Uninstall.exe fix) + authPublisher CPC Utils
