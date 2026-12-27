@@ -40,11 +40,11 @@ All notable changes to CPC 7z SFX Builder. Every published build is listed on [c
 
 ## [1.0.8.47] — 2026-12-19
 
-- Névjegy: kettőspontok a címkék végén és közös értékoszlop-igazítás (Weboldal:, Hibabejelentés:, Licenc és kapcsolat:).
+- About page: colons at the end of the labels and a shared value column alignment (Website:, Report an issue:, License & contact:).
 
 ## [1.0.8.46] — 2026-12-19
 
-- Névjegy: GitHub oldal és GitHub Issues link, valamint halványabb „Licenc és kapcsolat” (support@cpcutils.com) sor; a hibabejelentés elsődlegesen GitHubra mutat.
+- About page: GitHub page and GitHub Issues links added, plus a dimmer “License & contact” (support@cpcutils.com) row; the issue report now points to GitHub first.
 
 ## [1.0.8.45] — 2026-12-18
 
