@@ -2,6 +2,10 @@
 
 All notable changes to CPC 7z SFX Builder. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
 
+## [1.0.8.59] — 2026-12-28
+
+- Installer (Setup) package on the software portals; the portable version stays available from cpcutils.com
+
 ## [1.0.8.58] — 2026-12-27
 
 - Review fixes (F24-F32):
